@@ -275,7 +275,7 @@ document.getElementById("search-btn").addEventListener("click", () => {
   } else {
     document.getElementById("no-results").classList.remove("hidden");
   }
-  document.getElementById("sin-search").value = "H";
+  document.getElementById("sin-search").value = "I";
 });
 
 // Filter by Date Range, Type, Voltage, and Cycle
@@ -322,12 +322,12 @@ document
 
 // Export filtered results as CSV
 document.getElementById("export-btn").addEventListener("click", () => {
-  exportToCSV(currentFilteredResults, "Habaraduwa_filtered_data");
+  exportToCSV(currentFilteredResults, "Galle_filtered_data");
 });
 
 // Export all data as CSV
 document.getElementById("export-all-btn").addEventListener("click", () => {
-  exportToCSV(electricalData, "Habaraduwa_all_data");
+  exportToCSV(electricalData, "Galle_all_data");
 });
 
 // Initialize the application

@@ -137,7 +137,7 @@ async function deleteRecord(sin) {
 function clearForm() {
   document.getElementById("record-form").reset();
   document.getElementById("record-id").value = "";
-  document.getElementById("sin").value = "H";
+  document.getElementById("sin").value = "I";
   document.getElementById("new-sub").value = "false";
   // Reset subtitle to "Add New Data"
   document.getElementById("form-subtitle").textContent = "Add New Data";
@@ -153,7 +153,7 @@ function searchBySIN() {
     (item) => item.SIN.toUpperCase() === searchTerm
   );
   displayRecords(matchingRecords);
-  document.getElementById("search-sin").value = "H";
+  document.getElementById("search-sin").value = "I";
 }
 
 // Calculate next maintenance date
